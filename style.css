@@ -1,0 +1,176 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #333;
+    background-color: #f1f1f1;
+    line-height: 1.6;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: #a4da9f;
+    box-shadow: 0 2px 10px #355a36;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo{
+    font-family: "deseo-medium", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.5rem;
+    color: #222;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a{
+    font-family: "cofo-glassier", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 25px;
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+    transition: color 0.3s;
+    
+}
+
+nav a:hover{
+    color: #33a539;
+    text-decoration: underline;
+}
+
+.hero{
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #5fc26f,#3b7945);
+    color: #f1f1f1;
+}
+.hero h1{
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+.hero h1 span{
+    color: #abe9b4;
+    font-family: "deseo-medium", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.hero p{
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+.portifolio{
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.portifolio h2{
+    font-family: "Chewy", system-ui;
+    font-weight: 400;
+     font-style: normal;
+    font-size: 2rem;
+    margin-bottom: 50px;
+    color: #222;
+    position: relative;
+}
+
+.galeria{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.projeto{
+    position: relative;
+    width: 320px;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px #b4aeae;
+    transition: transform 0.3s;
+}
+
+.projeto img{
+    width: 100%;
+    height: 100%;
+    display: block;
+    transition: transform 0.4s ease;
+    object-fit: cover;
+}
+
+.projeto:hover img{
+    transform: scale(1.1);
+}
+
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: #095319a8;
+    color: #fff;
+    opacity: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.4s ease;
+}
+
+.projeto:hover .overlay{
+    opacity: 1;
+}
+
+.overlay a:link{
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.overlay a:visited{
+    color: #ffffff;
+   
+}
+
+
+footer{
+    text-align: center;
+    padding: 30px;
+    background-color: #fff;
+    border-top: 1 solid #b4aeae;
+    color: #355a36;
+}
+
+.icones a:link{
+    color: #33a539;
+
+}
+
+.icones a:visited{
+    color: #33a539;    
+
+}
+
+.icones a:hover{
+    color: #8735a8;
+    text-shadow: 1px 2px 5px #355a36;
+    font-size: 20px;
+}
